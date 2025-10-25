@@ -1,0 +1,41 @@
+<mvc:View controllerName="com.demo.myfirstproj.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="view1">
+    <content>
+    <!-- <Button text="Click me" press="onPress"></Button> -->
+    <Text id="idTxtWelcome" 
+          text="Welcome to SAP UI5" 
+          textAlign="Center" 
+          width="100%"
+          class="sapMH1FontSize" ></Text>
+
+          <Label text="Enter your name:" 
+                 required="true"
+                 class="sapUiTinyMarginBegin sapUiTinyMarginTop"
+                 id="idLablName"></Label>
+
+          <Input width="30%" 
+                 maxLength="10" 
+                 value="Sadiq" 
+                 class="sapUiTinyMarginBegin"
+                 id="idIpName"
+                 enabled="true"></Input>
+
+          <Button text="Submit" 
+                  type="Emphasized" 
+                  class="sapUiTinyMarginBegin"
+                  press="onSubmit"
+                  id="idBtnSubmit"></Button>
+
+    </content>
+    <footer>
+    <Bar  >
+    <contentRight>
+    <Button text="Click me" 
+            press="onPress"></Button>
+    </contentRight>
+    </Bar>
+    </footer>
+    </Page>
+</mvc:View>

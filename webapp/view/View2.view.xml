@@ -1,0 +1,9 @@
+<mvc:View controllerName="com.demo.myfirstproj.controller.View2"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page2" title="View2" showNavButton="true" navButtonPress="goBackToView1">
+    <content>
+    <!-- <Button text="goBackToView1" press="goBackToView1"></Button> -->
+    </content>
+    </Page>
+</mvc:View>
